@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f6ede2">
+  <title>Bir kahve?</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main class="invitation">
+    <div class="illustration" aria-hidden="true">
+      <span class="heart heart-left">♥</span><span class="heart heart-right">♥</span>
+      <div class="steam"><i></i><i></i><i></i></div>
+      <div class="saucer"></div>
+      <div class="cup-motion"><div class="handle"></div><div class="cup"><span>♥</span></div></div>
+    </div>
+    <p id="dedication" class="dedication">Bu davet sana özel</p>
+    <h1>Bir kahve içmeye<br> ne dersin? ☕</h1>
+    <section id="choices" aria-label="Cevabın">
+      <p class="note">Kahve bahane, seninle biraz sohbet etmek güzel olur.</p>
+      <div class="actions">
+        <button id="yes" type="button">Olur, neden olmasın? 🤎</button>
+        <button id="later" class="quiet" type="button">Belki başka zaman</button>
+      </div>
+    </section>
+    <section id="result" hidden>
+      <h2 id="result-title" tabindex="-1"></h2>
+      <p id="result-note" class="note"></p>
+      <form id="meeting" hidden>
+        <label for="meeting-at">İstersen sana uyan gün ve saati seç</label>
+        <input id="meeting-at" type="datetime-local" required>
+        <small id="zone"></small>
+        <button type="submit">Bu saati öner</button>
+      </form>
+    </section>
+    <p id="status" role="status" class="status"></p>
+    <noscript>Davete cevap vermek için JavaScript’i açman gerekiyor.</noscript>
+  </main>
+  <canvas id="confetti" aria-hidden="true" hidden></canvas>
+</body>
+</html>

@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+.env*
+**/appsettings.Local.json
+*.user
+*.pfx
+*.pem
+*.publishsettings
